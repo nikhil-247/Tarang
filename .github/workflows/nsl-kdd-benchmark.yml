@@ -11,6 +11,9 @@ on:
       - 'pyproject.toml'
       - '.github/workflows/nsl-kdd-benchmark.yml'
 
+permissions:
+  contents: read
+
 concurrency:
   group: nsl-kdd-benchmark-${{ github.ref }}
   cancel-in-progress: true
