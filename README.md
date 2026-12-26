@@ -122,6 +122,17 @@ pytest -q
 
 CI validates the Python test suite and the separate NSL-KDD benchmark workflow.
 
+## Contributing and community
+
+Contributions are welcome, including bug fixes, tests, documentation, reproducibility improvements, and carefully scoped feature proposals.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) for the development environment, test commands, benchmark workflow, and pull request checklist.
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md) in project spaces.
+- Use the GitHub issue templates for reproducible bug reports and feature requests.
+- Read [SECURITY.md](SECURITY.md) before reporting a suspected vulnerability. Please do not publish sensitive security details in a public issue.
+
+The project is maintained as an open-source research and engineering prototype. Contributions should preserve the distinction between synthetic smoke tests, public-benchmark results, and production performance.
+
 ## Production-readiness roadmap
 
 - calibrated probabilities
